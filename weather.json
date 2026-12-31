@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-31T15:49:23Z",
+    "last_updated": "2026-12-31T21:36:17Z",
     "current_weather": {
         "wind_speed": "二級",
         "weather_desc": "天晴"
@@ -7,7 +7,7 @@
     "stations_weather": [
         {
             "sysauthor": "DSMG-DDI",
-            "syspubdate": "2026-12-31 23:40",
+            "syspubdate": "2027-01-01 05:30",
             "syslanguage": "0",
             "version": "1.05"
         },
@@ -25,49 +25,49 @@
         },
         {
             "stationname": "紀念孫中山市政公園",
-            "recordtime": "2026-12-31 23:40"
+            "recordtime": "2027-01-01 05:30"
         },
         {
             "measureunit": "°C",
             "type": "8",
-            "value": "24",
-            "dvalue": "23.5"
-        },
-        {
-            "measureunit": "°C",
-            "type": "9",
             "value": "19",
             "dvalue": "19.4"
         },
         {
             "measureunit": "°C",
-            "type": "3",
-            "value": "20",
-            "dvalue": "19.9"
-        },
-        {
-            "measureunit": "%",
-            "type": "3",
-            "value": "78",
-            "dvalue": "78"
+            "type": "9",
+            "value": "17",
+            "dvalue": "16.9"
         },
         {
             "measureunit": "°C",
             "type": "3",
-            "value": "16",
-            "dvalue": "16.0"
+            "value": "17",
+            "dvalue": "16.9"
+        },
+        {
+            "measureunit": "%",
+            "type": "3",
+            "value": "56",
+            "dvalue": "56"
+        },
+        {
+            "measureunit": "°C",
+            "type": "3",
+            "value": "8",
+            "dvalue": "8.0"
         },
         {
             "measureunit": "km/h",
             "type": "3",
-            "value": "16",
-            "dvalue": "15.8"
+            "value": "22",
+            "dvalue": "21.6"
         },
         {
             "measureunit": "km/h",
             "type": "3",
             "value": "8",
-            "dvalue": "7.6"
+            "dvalue": "7.9"
         },
         {
             "measureunit": "mm",
@@ -90,180 +90,42 @@
         {
             "measureunit": "°",
             "type": "3",
-            "value": "N",
-            "dvalue": "N",
-            "degree": "1",
-            "winddescription": "北"
+            "value": "NNE",
+            "dvalue": "NNE",
+            "degree": "17",
+            "winddescription": "東北偏北"
         },
         {
-            "feelslikelevel": "5",
-            "feelslikedescription": "和暖"
+            "feelslikelevel": "4",
+            "feelslikedescription": "清涼"
         },
         {
             "stationname": "黑沙環",
-            "recordtime": "2026-12-31 23:40"
+            "recordtime": "2027-01-01 05:30"
         },
         {
             "measureunit": "°C",
             "type": "8",
-            "value": "22",
-            "dvalue": "22.5"
+            "value": "20",
+            "dvalue": "19.9"
         },
         {
             "measureunit": "°C",
             "type": "9",
-            "value": "19",
-            "dvalue": "19.1"
+            "value": "17",
+            "dvalue": "17.1"
         },
         {
             "measureunit": "°C",
             "type": "3",
-            "value": "20",
-            "dvalue": "20.3"
-        },
-        {
-            "measureunit": "%",
-            "type": "3",
-            "value": "76",
-            "dvalue": "76"
-        },
-        {
-            "measureunit": "km/h",
-            "type": "3",
-            "value": "11",
-            "dvalue": "10.8"
-        },
-        {
-            "measureunit": "km/h",
-            "type": "3",
-            "value": "3",
-            "dvalue": "2.5"
-        },
-        {
-            "measureunit": "mm",
-            "type": "5",
-            "value": "0.2",
-            "dvalue": "0.2"
-        },
-        {
-            "measureunit": "°",
-            "type": "3",
-            "value": "NE",
-            "dvalue": "NE",
-            "degree": "47",
-            "winddescription": "東北"
-        },
-        {
-            "stationname": "大炮台",
-            "recordtime": "2026-12-31 23:40"
-        },
-        {
-            "measureunit": "°C",
-            "type": "8",
-            "value": "23",
-            "dvalue": "23.1"
+            "value": "17",
+            "dvalue": "17.1"
         },
         {
             "measureunit": "°C",
             "type": "3",
-            "value": "20",
-            "dvalue": "19.5"
-        },
-        {
-            "measureunit": "°C",
-            "type": "3",
-            "value": "16",
-            "dvalue": "15.5"
-        },
-        {
-            "measureunit": "km/h",
-            "type": "3",
-            "value": "24",
-            "dvalue": "23.8"
-        },
-        {
-            "measureunit": "km/h",
-            "type": "3",
-            "value": "13",
-            "dvalue": "13.0"
-        },
-        {
-            "measureunit": "°",
-            "type": "3",
-            "value": "NNW",
-            "dvalue": "NNW",
-            "degree": "338",
-            "winddescription": "西北偏北"
-        },
-        {
-            "stationname": "外港",
-            "recordtime": "2026-12-31 23:40"
-        },
-        {
-            "measureunit": "°C",
-            "type": "8",
-            "value": "24",
-            "dvalue": "23.9"
-        },
-        {
-            "measureunit": "°C",
-            "type": "3",
-            "value": "20",
-            "dvalue": "20.0"
-        },
-        {
-            "measureunit": "°C",
-            "type": "3",
-            "value": "16",
-            "dvalue": "16.1"
-        },
-        {
-            "measureunit": "km/h",
-            "type": "3",
-            "value": "12",
-            "dvalue": "11.9"
-        },
-        {
-            "measureunit": "°",
-            "type": "3",
-            "value": "NNW",
-            "dvalue": "NNW",
-            "degree": "335",
-            "winddescription": "西北偏北"
-        },
-        {
-            "measureunit": "hPa",
-            "type": "3",
-            "value": "1018.2",
-            "dvalue": "1018.2"
-        },
-        {
-            "measureunit": "hPa",
-            "type": "3",
-            "value": "1016.2",
-            "dvalue": "1016.2"
-        },
-        {
-            "stationname": "媽閣",
-            "recordtime": "2026-12-31 23:40"
-        },
-        {
-            "measureunit": "°C",
-            "type": "8",
-            "value": "23",
-            "dvalue": "23.4"
-        },
-        {
-            "measureunit": "°C",
-            "type": "9",
-            "value": "20",
-            "dvalue": "19.7"
-        },
-        {
-            "measureunit": "%",
-            "type": "3",
-            "value": "77",
-            "dvalue": "77"
+            "value": "8",
+            "dvalue": "8.3"
         },
         {
             "measureunit": "km/h",
@@ -274,8 +136,8 @@
         {
             "measureunit": "km/h",
             "type": "3",
-            "value": "12",
-            "dvalue": "11.5"
+            "value": "13",
+            "dvalue": "13.3"
         },
         {
             "measureunit": "°",
@@ -286,110 +148,74 @@
             "winddescription": "西北偏北"
         },
         {
-            "measureunit": "hPa",
-            "type": "3",
-            "value": "1018.6",
-            "dvalue": "1018.6"
-        },
-        {
-            "measureunit": "hPa",
-            "type": "3",
-            "value": "1016.6",
-            "dvalue": "1016.6"
-        },
-        {
-            "stationname": "大潭山",
-            "recordtime": "2026-12-31 23:40"
+            "stationname": "大炮台",
+            "recordtime": "2027-01-01 05:30"
         },
         {
             "measureunit": "°C",
             "type": "8",
-            "value": "26",
-            "dvalue": "25.6"
+            "value": "19",
+            "dvalue": "19.1"
         },
         {
             "measureunit": "°C",
             "type": "9",
-            "value": "18",
-            "dvalue": "18.2"
+            "value": "16",
+            "dvalue": "16.4"
         },
         {
             "measureunit": "°C",
             "type": "3",
-            "value": "18",
-            "dvalue": "18.2"
+            "value": "16",
+            "dvalue": "16.4"
         },
         {
             "measureunit": "%",
             "type": "3",
-            "value": "91",
-            "dvalue": "91"
+            "value": "55",
+            "dvalue": "55"
         },
         {
             "measureunit": "°C",
             "type": "3",
-            "value": "17",
-            "dvalue": "16.8"
+            "value": "8",
+            "dvalue": "7.5"
         },
         {
             "measureunit": "km/h",
             "type": "3",
-            "value": "20",
-            "dvalue": "19.8"
+            "value": "40",
+            "dvalue": "40.0"
         },
         {
             "measureunit": "km/h",
-            "type": "3",
-            "value": "11",
-            "dvalue": "11.2"
-        },
-        {
-            "measureunit": "mm",
-            "type": "5",
-            "value": "1.8",
-            "dvalue": "1.8"
-        },
-        {
-            "measureunit": "°",
-            "type": "3",
-            "value": "NNW",
-            "dvalue": "NNW",
-            "degree": "340",
-            "winddescription": "西北偏北"
-        },
-        {
-            "measureunit": "hPa",
-            "type": "3",
-            "value": "1004.8",
-            "dvalue": "1004.8"
-        },
-        {
-            "stationname": "東亞運大馬路",
-            "recordtime": "2026-12-31 23:40"
-        },
-        {
-            "measureunit": "°C",
-            "type": "8",
-            "value": "24",
-            "dvalue": "24.0"
-        },
-        {
-            "measureunit": "°C",
-            "type": "9",
-            "value": "19",
-            "dvalue": "19.2"
-        },
-        {
-            "measureunit": "°C",
             "type": "3",
             "value": "20",
             "dvalue": "20.2"
         },
         {
-            "measureunit": "%",
+            "measureunit": "°",
             "type": "3",
-            "value": "82",
-            "dvalue": "82"
+            "value": "N",
+            "dvalue": "N",
+            "degree": "3",
+            "winddescription": "北"
+        },
+        {
+            "stationname": "外港",
+            "recordtime": "2027-01-01 05:30"
+        },
+        {
+            "measureunit": "°C",
+            "type": "8",
+            "value": "20",
+            "dvalue": "19.7"
+        },
+        {
+            "measureunit": "°C",
+            "type": "9",
+            "value": "17",
+            "dvalue": "17.0"
         },
         {
             "measureunit": "°C",
@@ -398,76 +224,244 @@
             "dvalue": "17.0"
         },
         {
-            "measureunit": "km/h",
+            "measureunit": "°C",
             "type": "3",
-            "value": "15",
-            "dvalue": "14.8"
+            "value": "8",
+            "dvalue": "8.2"
         },
         {
             "measureunit": "km/h",
             "type": "3",
-            "value": "8",
-            "dvalue": "8.3"
+            "value": "44",
+            "dvalue": "44.3"
+        },
+        {
+            "measureunit": "km/h",
+            "type": "3",
+            "value": "24",
+            "dvalue": "24.5"
         },
         {
             "measureunit": "°",
             "type": "3",
             "value": "NNW",
             "dvalue": "NNW",
-            "degree": "345",
+            "degree": "339",
             "winddescription": "西北偏北"
         },
         {
             "measureunit": "hPa",
             "type": "3",
-            "value": "1018.3",
-            "dvalue": "1018.3"
+            "value": "1020.4",
+            "dvalue": "1020.4"
         },
         {
             "measureunit": "hPa",
             "type": "3",
-            "value": "1017.6",
-            "dvalue": "1017.6"
+            "value": "1018.4",
+            "dvalue": "1018.4"
         },
         {
-            "stationname": "九澳",
-            "recordtime": "2026-12-31 23:40"
+            "stationname": "媽閣",
+            "recordtime": "2027-01-01 05:30"
+        },
+        {
+            "measureunit": "°C",
+            "type": "8",
+            "value": "20",
+            "dvalue": "19.8"
         },
         {
             "measureunit": "°C",
             "type": "9",
-            "value": "18",
-            "dvalue": "18.4"
-        },
-        {
-            "measureunit": "°C",
-            "type": "3",
-            "value": "19",
-            "dvalue": "19.1"
-        },
-        {
-            "measureunit": "%",
-            "type": "3",
-            "value": "88",
-            "dvalue": "88"
+            "value": "17",
+            "dvalue": "17.2"
         },
         {
             "measureunit": "°C",
             "type": "3",
             "value": "17",
-            "dvalue": "17.1"
+            "dvalue": "17.2"
+        },
+        {
+            "measureunit": "%",
+            "type": "3",
+            "value": "54",
+            "dvalue": "54"
+        },
+        {
+            "measureunit": "°C",
+            "type": "3",
+            "value": "8",
+            "dvalue": "7.7"
         },
         {
             "measureunit": "km/h",
             "type": "3",
+            "value": "30",
+            "dvalue": "30.2"
+        },
+        {
+            "measureunit": "km/h",
+            "type": "3",
+            "value": "17",
+            "dvalue": "16.9"
+        },
+        {
+            "measureunit": "°",
+            "type": "3",
+            "value": "N",
+            "dvalue": "N",
+            "degree": "9",
+            "winddescription": "北"
+        },
+        {
+            "measureunit": "hPa",
+            "type": "3",
+            "value": "1020.6",
+            "dvalue": "1020.6"
+        },
+        {
+            "measureunit": "hPa",
+            "type": "3",
+            "value": "1018.6",
+            "dvalue": "1018.6"
+        },
+        {
+            "stationname": "大潭山",
+            "recordtime": "2027-01-01 05:30"
+        },
+        {
+            "measureunit": "°C",
+            "type": "8",
             "value": "18",
-            "dvalue": "17.6"
+            "dvalue": "18.0"
+        },
+        {
+            "measureunit": "°C",
+            "type": "9",
+            "value": "16",
+            "dvalue": "15.5"
+        },
+        {
+            "measureunit": "°C",
+            "type": "3",
+            "value": "16",
+            "dvalue": "15.5"
+        },
+        {
+            "measureunit": "%",
+            "type": "3",
+            "value": "68",
+            "dvalue": "68"
+        },
+        {
+            "measureunit": "°C",
+            "type": "3",
+            "value": "10",
+            "dvalue": "9.7"
         },
         {
             "measureunit": "km/h",
             "type": "3",
-            "value": "12",
-            "dvalue": "12.2"
+            "value": "39",
+            "dvalue": "38.5"
+        },
+        {
+            "measureunit": "km/h",
+            "type": "3",
+            "value": "25",
+            "dvalue": "25.2"
+        },
+        {
+            "measureunit": "hPa",
+            "type": "3",
+            "value": "1020.1",
+            "dvalue": "1020.1"
+        },
+        {
+            "measureunit": "hPa",
+            "type": "3",
+            "value": "1006.6",
+            "dvalue": "1006.6"
+        },
+        {
+            "feelslikelevel": "3",
+            "feelslikedescription": "寒冷"
+        },
+        {
+            "stationname": "東亞運大馬路",
+            "recordtime": "2027-01-01 05:30"
+        },
+        {
+            "measureunit": "%",
+            "type": "3",
+            "value": "57",
+            "dvalue": "57"
+        },
+        {
+            "measureunit": "°C",
+            "type": "3",
+            "value": "8",
+            "dvalue": "8.4"
+        },
+        {
+            "measureunit": "km/h",
+            "type": "3",
+            "value": "32",
+            "dvalue": "32.0"
+        },
+        {
+            "measureunit": "km/h",
+            "type": "3",
+            "value": "17",
+            "dvalue": "16.6"
+        },
+        {
+            "measureunit": "hPa",
+            "type": "3",
+            "value": "1020.3",
+            "dvalue": "1020.3"
+        },
+        {
+            "measureunit": "hPa",
+            "type": "3",
+            "value": "1019.6",
+            "dvalue": "1019.6"
+        },
+        {
+            "stationname": "九澳",
+            "recordtime": "2027-01-01 05:30"
+        },
+        {
+            "measureunit": "°C",
+            "type": "8",
+            "value": "19",
+            "dvalue": "19.0"
+        },
+        {
+            "measureunit": "%",
+            "type": "3",
+            "value": "64",
+            "dvalue": "64"
+        },
+        {
+            "measureunit": "°C",
+            "type": "3",
+            "value": "10",
+            "dvalue": "9.6"
+        },
+        {
+            "measureunit": "km/h",
+            "type": "3",
+            "value": "57",
+            "dvalue": "57.2"
+        },
+        {
+            "measureunit": "km/h",
+            "type": "3",
+            "value": "33",
+            "dvalue": "33.5"
         },
         {
             "measureunit": "°",
@@ -480,254 +474,200 @@
         {
             "measureunit": "hPa",
             "type": "3",
-            "value": "1018.0",
-            "dvalue": "1018.0"
+            "value": "1020.0",
+            "dvalue": "1020.0"
         },
         {
             "measureunit": "hPa",
             "type": "3",
-            "value": "1014.9",
-            "dvalue": "1014.9"
+            "value": "1016.8",
+            "dvalue": "1016.8"
         },
         {
             "stationname": "澳門大學",
-            "recordtime": "2026-12-31 23:40"
-        },
-        {
-            "measureunit": "°C",
-            "type": "8",
-            "value": "24",
-            "dvalue": "24.2"
-        },
-        {
-            "measureunit": "°C",
-            "type": "9",
-            "value": "19",
-            "dvalue": "18.7"
-        },
-        {
-            "measureunit": "km/h",
-            "type": "3",
-            "value": "13",
-            "dvalue": "13.3"
-        },
-        {
-            "measureunit": "mm",
-            "type": "5",
-            "value": "0.8",
-            "dvalue": "0.8"
-        },
-        {
-            "measureunit": "°",
-            "type": "3",
-            "value": "NNW",
-            "dvalue": "NNW",
-            "degree": "334",
-            "winddescription": "西北偏北"
-        },
-        {
-            "measureunit": "hPa",
-            "type": "3",
-            "value": "1018.1",
-            "dvalue": "1018.1"
-        },
-        {
-            "measureunit": "hPa",
-            "type": "3",
-            "value": "1017.4",
-            "dvalue": "1017.4"
-        },
-        {
-            "stationname": "路環市區",
-            "recordtime": "2026-12-31 23:40"
-        },
-        {
-            "measureunit": "°C",
-            "type": "8",
-            "value": "24",
-            "dvalue": "24.5"
-        },
-        {
-            "measureunit": "°C",
-            "type": "9",
-            "value": "20",
-            "dvalue": "19.5"
-        },
-        {
-            "measureunit": "°C",
-            "type": "3",
-            "value": "20",
-            "dvalue": "20.5"
+            "recordtime": "2027-01-01 05:30"
         },
         {
             "measureunit": "%",
             "type": "3",
-            "value": "80",
-            "dvalue": "80"
+            "value": "60",
+            "dvalue": "60"
+        },
+        {
+            "measureunit": "°C",
+            "type": "3",
+            "value": "9",
+            "dvalue": "9.2"
         },
         {
             "measureunit": "km/h",
             "type": "3",
-            "value": "13",
-            "dvalue": "12.6"
+            "value": "34",
+            "dvalue": "33.8"
         },
         {
             "measureunit": "km/h",
             "type": "3",
-            "value": "7",
-            "dvalue": "6.8"
-        },
-        {
-            "measureunit": "mm",
-            "type": "5",
-            "value": "0.4",
-            "dvalue": "0.4"
+            "value": "20",
+            "dvalue": "19.8"
         },
         {
             "measureunit": "°",
             "type": "3",
-            "value": "NW",
-            "dvalue": "NW",
-            "degree": "303",
-            "winddescription": "西北"
+            "value": "NNE",
+            "dvalue": "NNE",
+            "degree": "21",
+            "winddescription": "東北偏北"
         },
         {
-            "stationname": "澳門大橋北",
-            "recordtime": "2026-12-31 23:40"
-        },
-        {
-            "measureunit": "km/h",
+            "measureunit": "hPa",
             "type": "3",
-            "value": "28",
-            "dvalue": "28.4"
+            "value": "1019.4",
+            "dvalue": "1019.4"
         },
         {
-            "measureunit": "km/h",
-            "type": "3",
-            "value": "19",
-            "dvalue": "19.4"
+            "stationname": "路環市區",
+            "recordtime": "2027-01-01 05:30"
         },
         {
-            "measureunit": "°",
-            "type": "3",
-            "value": "NNW",
-            "dvalue": "NNW",
-            "degree": "344",
-            "winddescription": "西北偏北"
-        },
-        {
-            "stationname": "澳門大橋南",
-            "recordtime": "2026-12-31 23:40"
-        },
-        {
-            "measureunit": "km/h",
-            "type": "3",
-            "value": "29",
-            "dvalue": "29.2"
-        },
-        {
-            "measureunit": "km/h",
-            "type": "3",
-            "value": "22",
-            "dvalue": "21.6"
-        },
-        {
-            "stationname": "友誼大橋北",
-            "recordtime": "2026-12-31 23:40"
-        },
-        {
-            "measureunit": "km/h",
-            "type": "3",
-            "value": "21",
-            "dvalue": "20.9"
-        },
-        {
-            "measureunit": "km/h",
-            "type": "3",
-            "value": "14",
-            "dvalue": "14.4"
-        },
-        {
-            "stationname": "友誼大橋南",
-            "recordtime": "2026-12-31 23:40"
-        },
-        {
-            "measureunit": "km/h",
-            "type": "3",
-            "value": "27",
-            "dvalue": "27.4"
-        },
-        {
-            "measureunit": "°",
-            "type": "3",
-            "value": "NNW",
-            "dvalue": "NNW",
-            "degree": "348",
-            "winddescription": "西北偏北"
-        },
-        {
-            "stationname": "嘉樂庇總督大橋",
-            "recordtime": "2026-12-31 23:40"
-        },
-        {
-            "measureunit": "km/h",
-            "type": "3",
-            "value": "17",
-            "dvalue": "16.6"
+            "measureunit": "°C",
+            "type": "8",
+            "value": "20",
+            "dvalue": "20.3"
         },
         {
             "measureunit": "km/h",
             "type": "3",
             "value": "9",
-            "dvalue": "9.4"
+            "dvalue": "9.0"
         },
         {
             "measureunit": "°",
             "type": "3",
-            "value": "NNW",
-            "dvalue": "NNW",
-            "degree": "339",
-            "winddescription": "西北偏北"
+            "value": "NE",
+            "dvalue": "NE",
+            "degree": "38",
+            "winddescription": "東北"
+        },
+        {
+            "stationname": "澳門大橋北",
+            "recordtime": "2027-01-01 05:30"
+        },
+        {
+            "measureunit": "km/h",
+            "type": "3",
+            "value": "49",
+            "dvalue": "49.0"
+        },
+        {
+            "measureunit": "km/h",
+            "type": "3",
+            "value": "28",
+            "dvalue": "28.1"
+        },
+        {
+            "stationname": "澳門大橋南",
+            "recordtime": "2027-01-01 05:30"
+        },
+        {
+            "measureunit": "km/h",
+            "type": "3",
+            "value": "43",
+            "dvalue": "43.2"
+        },
+        {
+            "measureunit": "km/h",
+            "type": "3",
+            "value": "30",
+            "dvalue": "29.9"
+        },
+        {
+            "stationname": "友誼大橋北",
+            "recordtime": "2027-01-01 05:30"
+        },
+        {
+            "measureunit": "km/h",
+            "type": "3",
+            "value": "41",
+            "dvalue": "40.7"
+        },
+        {
+            "measureunit": "km/h",
+            "type": "3",
+            "value": "28",
+            "dvalue": "27.7"
+        },
+        {
+            "measureunit": "°",
+            "type": "3",
+            "value": "NNE",
+            "dvalue": "NNE",
+            "degree": "11",
+            "winddescription": "東北偏北"
+        },
+        {
+            "stationname": "友誼大橋南",
+            "recordtime": "2027-01-01 05:30"
+        },
+        {
+            "measureunit": "km/h",
+            "type": "3",
+            "value": "50",
+            "dvalue": "49.7"
+        },
+        {
+            "measureunit": "km/h",
+            "type": "3",
+            "value": "34",
+            "dvalue": "34.2"
+        },
+        {
+            "measureunit": "°",
+            "type": "3",
+            "value": "NNE",
+            "dvalue": "NNE",
+            "degree": "22",
+            "winddescription": "東北偏北"
+        },
+        {
+            "stationname": "嘉樂庇總督大橋",
+            "recordtime": "2027-01-01 05:30"
+        },
+        {
+            "measureunit": "°",
+            "type": "3",
+            "value": "N",
+            "dvalue": "N",
+            "degree": "10",
+            "winddescription": "北"
         },
         {
             "stationname": "西灣大橋",
-            "recordtime": "2026-12-31 23:40"
+            "recordtime": "2027-01-01 05:30"
         },
         {
             "measureunit": "km/h",
             "type": "3",
-            "value": "24",
-            "dvalue": "24.5"
+            "value": "32",
+            "dvalue": "32.4"
+        },
+        {
+            "stationname": "蓮花大橋",
+            "recordtime": "2027-01-01 05:30"
         },
         {
             "measureunit": "km/h",
             "type": "3",
-            "value": "15",
-            "dvalue": "15.1"
+            "value": "29",
+            "dvalue": "28.8"
         },
         {
             "measureunit": "°",
             "type": "3",
-            "value": "NNW",
-            "dvalue": "NNW",
-            "degree": "346",
-            "winddescription": "西北偏北"
-        },
-        {
-            "stationname": "蓮花大橋",
-            "recordtime": "2026-12-31 23:40"
-        },
-        {
-            "measureunit": "km/h",
-            "type": "3",
-            "value": "26",
-            "dvalue": "26.3"
-        },
-        {
-            "measureunit": "km/h",
-            "type": "3",
-            "value": "21",
-            "dvalue": "20.5"
+            "value": "N",
+            "dvalue": "N",
+            "degree": "6",
+            "winddescription": "北"
         }
     ],
     "forecast_7days": [
